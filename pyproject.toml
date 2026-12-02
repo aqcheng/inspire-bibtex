@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inspire-bib"
+version = "0.1.0"
+description = "Resolve arXiv IDs, INSPIRE-HEP codes, and paper titles into BibTeX using the INSPIRE-HEP REST API with SciX/ADS fallback."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.28.0",
+]
+
+[project.scripts]
+inspire-bib = "inspire_bib.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["inspire_bib*"]

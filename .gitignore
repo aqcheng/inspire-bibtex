@@ -1,0 +1,15 @@
+# Local configuration with real API keys (do not commit)
+config.toml
+inspire_bib.toml
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.venv/
+venv/

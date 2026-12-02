@@ -1,0 +1,40 @@
+# Example configuration for inspire_bib
+# Copy this file to `config.toml` (or ~/.config/inspire_bib/config.toml)
+# and fill in your API keys. Command-line flags override values in this file.
+
+[api_keys]
+# Required only when falling back to SciX / NASA ADS for papers not on INSPIRE-HEP.
+# Get a free token at: https://scixplorer.org (Account -> Settings -> API Token)
+scix_api_key = ""
+
+# Optional: INSPIRE-HEP's public REST API does not currently require an API key,
+# but this field is supported for authenticated endpoints or future use.
+inspire_api_key = ""
+
+[endpoints]
+inspire_base_url = "https://inspirehep.net/api"
+inspire_web_url = "https://inspirehep.net"
+scix_base_url = "https://api.adsabs.harvard.edu/v1"
+
+[output]
+# Default BibTeX file to create or update in place when -o/--output is omitted.
+output_file = "bib.bib"
+
+[formatting]
+# Truncate author lists with more than this many authors (appending `and others`,
+# which BibTeX renders as "et al.").
+max_authors = 10
+
+# Convert arXiv-only entries without a publisher/journal to @misc.
+arxiv_only_as_misc = true
+
+# Exclude abstract fields from SciX BibTeX entries.
+exclude_scix_abstract = true
+
+[matching]
+# Minimum title similarity score (0.0 to 1.0) to accept a fuzzy "best fit" match
+# before falling back to SciX or marking an entry unmatched.
+similarity_threshold = 0.65
+
+# HTTP request timeout in seconds.
+timeout = 20.0

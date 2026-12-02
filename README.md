@@ -23,7 +23,7 @@ pip install -e .
 
 ### Direct install from GitHub (e.g., for cloud agents)
 ```bash
-pip install git+https://github.com/<your-username>/<your-repo>.git
+pip install git+https://github.com/aqcheng/inspire-bibtex.git
 ```
 
 Or run directly from a cloned checkout without installing (only `requests` is required, Python 3.11+):
